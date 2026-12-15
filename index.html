@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لرورو 🤍</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Tahoma,'Segoe UI',sans-serif;background:linear-gradient(160deg,#e9eeff,#fbeaf5);color:#3b3560;min-height:100vh;overflow-x:hidden;line-height:1.9}
+h2{text-align:center;margin:48px 12px 18px;font-size:1.5rem}
+#ov{position:fixed;inset:0;z-index:9;background:linear-gradient(160deg,#dfe6ff,#f9e2f1);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:opacity .8s}
+#ov.x{opacity:0;pointer-events:none}
+#ov .e{font-size:5rem;animation:b 2s infinite}
+@keyframes b{50%{transform:translateY(-12px)}}
+button{font:inherit;border:0;border-radius:30px;background:#7b6cf6;color:#fff;padding:10px 28px;cursor:pointer;box-shadow:0 6px 16px #7b6cf655}
+#mu{position:fixed;top:10px;left:10px;z-index:5;padding:6px 12px}
+header{text-align:center;padding:60px 12px 0}
+header h1{font-size:2rem}
+.m{max-width:520px;margin:14px auto;padding:16px 20px;background:#fff;border-radius:18px;box-shadow:0 6px 20px #7b6cf622;opacity:0;transform:translateY(24px);transition:.7s}
+.m.v{opacity:1;transform:none}
+.bk{perspective:900px;display:flex;flex-direction:column;align-items:center;gap:14px}
+#pg{width:min(86vw,340px);background:#fff;border-radius:16px;padding:12px;box-shadow:0 10px 30px #7b6cf633;text-align:center;cursor:pointer}
+#pg img{width:100%;height:min(95vw,420px);object-fit:cover;object-position:center 25%;border-radius:10px}
+#pg p{margin-top:8px;font-weight:bold}
+.f{animation:fl .6s}
+@keyframes fl{from{transform:rotateY(90deg);opacity:0}to{transform:none;opacity:1}}
+.nv{display:flex;gap:12px;align-items:center}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;max-width:720px;margin:0 auto;padding:0 14px}
+.g .m{margin:0;text-align:center}
+#lt{max-width:540px;margin:0 auto 80px;padding:0 14px;text-align:center}
+#lb{max-height:0;overflow:hidden;transition:max-height 1.4s;background:#fffdf7;border-radius:18px;margin-top:16px}
+#lb.o{max-height:900px;box-shadow:0 8px 24px #7b6cf633}
+#lb div{padding:22px;text-align:right}
+.h{position:fixed;bottom:-30px;animation:u 7s linear forwards;pointer-events:none;z-index:1}
+@keyframes u{to{transform:translateY(-110vh)}}
+</style></head><body>
+<audio id="a" src="song.mp3" loop></audio>
+<div id="ov"><div class="e">💌</div><h1 style="margin:14px 0">في حاجة عملتها عشانك يا رورو</h1><button id="go">افتحي</button></div>
+<button id="mu">🎵</button>
+<header><h1>إلى رورو 🤍</h1><p>ريهام .. رورو .. تربيتي الوسخة 😂</p></header>
+<h2>رسايل من قلبي 💌</h2><div id="ms"></div>
+<h2>كتابنا 📖</h2>
+<div class="bk"><div id="pg" onclick="go(1)"><img id="pi" alt=""><p id="pc"></p></div>
+<div class="nv"><button onclick="go(1)">‹ اللي بعدها</button><span id="n"></span><button onclick="go(-1)">الرجوع ›</button></div></div>
+<h2>ليه بحبك يا رورو؟ 💗</h2><div class="g" id="rs"></div>
+<h2>جواب أخير ليكي 💖</h2>
+<div id="lt"><button onclick="lb.classList.toggle('o')">اقرأي الجواب 💌</button>
+<div id="lb"><div id="tx"></div></div></div>
+<script>
+const SIGN='زوز',$=s=>document.getElementById(s);
+const M=['يا رورو، أكتر من 4 سنين وإنتي أحلى حاجة حصلتلي في الصحوبية. مش بقول عليكي صاحبتي بس، أنا بقول أختي اللي اخترتها بنفسي.',
+'إنتي الوحيدة اللي بحكيلها من غير ما أفكر هتقول إيه، لأني متأكد إنك هتسمعيني بقلبك قبل ودانك.',
+'ضحكتك بتصلّح يومي حتى لو كان أسوأ يوم في حياتي.',
+'في أيام الدنيا بتتقل فيها على الواحد، وإنتي عارفة إني جنبك دايماً، زي ما كنتي جنبي بالظبط.',
+'إنتي أقوى مما إنتي فاكرة، وأجمل بكتير مما بتشوفي نفسك.',
+'أي حد ممكن يعدي من حياتك ويمشي، إنما أنا باقي. ده وعد صاحب. 🤍'];
+const P=[['ريهام الشيك 😎','1'],['رورو لما بتضحك الدنيا بتنوّر ☀️','2'],['ابتسامة تخلّي أي يوم وحش يتصلّح','3'],['إطلالة الفرح والبريق ✨','4'],['تربيتي الوسخة في أحسن حالاتها 🔥😂','5'],['مود المراية والاستيكرز 🪞','6'],['نظرة "أنا عارفة إنك بتحبني" 😌🔥','7']];
+const R=['علشان بتسمعيني من غير ما تحكمي عليا','علشان بتفرحي لفرحي أكتر مني','علشان ضحكتك بتصلّح اليوم','علشان وإنتي تعبانة بتفتكري غيرك','علشان بعد 4 سنين لسه زي أول يوم','علشان إنتي رورو .. وبس 🤍'];
+M.forEach(t=>{const d=document.createElement('div');d.className='m';d.textContent=t;$('ms').append(d)});
+R.forEach(t=>{const d=document.createElement('div');d.className='m';d.textContent='💗 '+t;$('rs').append(d)});
+$('tx').innerHTML='يا ريهام .. يا رورو .. يا تربيتي الوسخة 😂<br><br>مش هعرف أشكرك على كل اللي عملتيه، بس عايزك تعرفي إنك مش بس صاحبتي، إنتي بيست فريند وسند وبيت.<br>أي وجع عدّى، عدّى عشان إنتي أقوى منه، وجنبك دايماً واحد بيحبك من قلبه.<br>ربنا يفرّحك على قد ما فرّحتيني، ويرزقك اللي يقدّرك ويستاهلك.<br>بحبك يا رورو 🤍<br><br><b>— صاحبك اللي مش هيسيبك، '+SIGN+'</b>';
+let i=0;function go(d){i=(i+d+P.length)%P.length;const p=$('pg');p.classList.remove('f');void p.offsetWidth;p.classList.add('f');$('pi').src='images/'+P[i][1]+'.jpg';$('pc').textContent=P[i][0];$('n').textContent=(i+1)+' / '+P.length}
+go(0);
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('v')),{threshold:.3});
+document.querySelectorAll('.m').forEach(m=>io.observe(m));
+const a=$('a');$('go').onclick=()=>{a.play().catch(()=>{});$('ov').classList.add('x')};
+$('mu').onclick=()=>{a.paused?a.play():a.pause()};
+setInterval(()=>{const h=document.createElement('span');h.className='h';h.textContent=['🤍','💙','💜'][Math.random()*3|0];h.style.left=Math.random()*95+'vw';h.style.fontSize=(14+Math.random()*16)+'px';document.body.append(h);setTimeout(()=>h.remove(),7000)},700);
+</script></body></html>
